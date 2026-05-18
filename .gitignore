@@ -1,0 +1,14 @@
+py310/
+hf/
+output/
+temp/
+__pycache__/
+*.pyc
+*.pyo
+
+.env
+.env.*
+!.env.example
+
+*.log
+*.tmp
